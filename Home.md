@@ -15,7 +15,7 @@
 ### Components
 * [Button](https://github.com/palexdev/MaterialFX/wiki/Buttons)
 * [Check Box](https://github.com/palexdev/MaterialFX/wiki/Checkboxes)
-* [Toggle Button](https://github.com/palexdev/MaterialFX/wiki/Toggles)
+* [Toggles](https://github.com/palexdev/MaterialFX/wiki/Toggles)
 * [Scroll Pane](https://github.com/palexdev/MaterialFX/wiki/ScrollPanes)
 * [Dialog](https://github.com/palexdev/MaterialFX/wiki/Dialogs)
 * [Notification](https://github.com/palexdev/MaterialFX/wiki/me/Notifications)
