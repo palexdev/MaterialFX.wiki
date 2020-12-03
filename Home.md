@@ -21,3 +21,15 @@
 * [Notification](https://github.com/palexdev/MaterialFX/wiki/Home/Notifications)
 * [Loader](https://github.com/palexdev/MaterialFX/wiki/Home/Loaders)
 * [Ripple Generator](https://github.com/palexdev/MaterialFX/wiki/Home/RippleGenerator)
+&nbsp;
+
+### Features Preview
+You can try MaterialFX features by:  
+  1. Downloading or cloning the repo and using `gradlew run` in the project root
+  2. Downloading the latest release here [Releases](https://github.com/palexdev/MaterialFX/releases), unzip it, go to image\bin folder and execute the right binary depending on the operating system
+
+<div align="center">
+
+#### Preview
+[![Demo Preview](https://img.youtube.com/vi/iMd6a94iMJs/0.jpg)](https://www.youtube.com/watch?v=iMd6a94iMJs)
+</div>
