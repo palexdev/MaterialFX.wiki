@@ -4,16 +4,18 @@
 * Stylesheets: mfx-button.css
 
 ### Properties
-1. rippleColor: specifies the ripples color on click
-2. rippleRadius: specifies the ripples radius on click
-3. rippleInDuration: specifies the start animation duration of ripples
-4. rippleOutDuration: specifies the out anmation duration of ripples
+| Property          | Description                                       |
+|-------------------|---------------------------------------------------|
+| rippleColor       | Specifies the ripples color on click              |
+| rippleRadius      | Specifies the ripples radius on click             |
+| rippleInDuration  | Specifies the start animation duration of ripples |
+| rippleOutDuration | specifies the out anmation duration of ripples    |
 
 ### Styleable Properties
-| Property    | Type       | CSS Declaration  | Values (specified only for CSS)   |
-|-------------|------------|------------------|-----------------------------------|
-| depthLevel  | Enumerator |                  |                                   |
-| buttonType  | Enumerator | -mfx-button-type | FLAT, RAISED (not case-sensitive) |
+| Property   | Description                                      | Type       | CSS Declaration  | Values (specified only for CSS)   |
+|------------|--------------------------------------------------|------------|------------------|-----------------------------------|
+| depthLevel | Specifies the shadow strength                    | Enumerator |                  |                                   |
+| buttonType | Specifies how the button appears, flat or raised | Enumerator | -mfx-button-type | FLAT, RAISED (not case-sensitive) |
 
 &nbsp;
 
