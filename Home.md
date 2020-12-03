@@ -9,7 +9,7 @@
 &nbsp;
 
 * [Components](#Components)
-* [Features Preview](#Demo)
+* [Features Preview](#Features Preview)
 &nbsp;
 
 ### Components
