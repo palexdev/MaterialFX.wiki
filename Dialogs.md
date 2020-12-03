@@ -15,3 +15,5 @@
 | animateIn       | Specifies if dialog show should be animated                                                                                                                          |
 | animateOut      | Specifies if the dialog close should be animated                                                                                                                     |
 | animationMillis | Specifies the duration of the animations                                                                                                                             |
+
+In the demo I created a new dialog in SceneBuilder, the info dialog. Since they can be built in SceneBuilder they should be enough versatile.
