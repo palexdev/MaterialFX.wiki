@@ -13,7 +13,7 @@
 | Property    | Type       | CSS Declaration  | Values (specified only for CSS)   |
 |-------------|------------|------------------|-----------------------------------|
 | depthLevel  | Enumerator |                  |                                   |
-| BUTTON_TYPE | Enumerator | -mfx-button-type | FLAT, RAISED (not case-sensitive) |
+| buttonType  | Enumerator | -mfx-button-type | FLAT, RAISED (not case-sensitive) |
 
 &nbsp;
 
