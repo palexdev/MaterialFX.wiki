@@ -17,3 +17,4 @@
 | animationMillis | Specifies the duration of the animations                                                                                                                             |
 
 In the demo I created a new dialog in SceneBuilder, the info dialog. Since they can be built in SceneBuilder they should be enough versatile.
+If you build a new dialog in SceneBuilder and you have a title and a content, don't forget to bind them to the dialog properties, like it's done in the class MFXDialogFactory
