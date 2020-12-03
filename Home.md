@@ -18,7 +18,7 @@
 * [Toggles](https://github.com/palexdev/MaterialFX/wiki/Toggles)
 * [Scroll Pane](https://github.com/palexdev/MaterialFX/wiki/ScrollPanes)
 * [Dialog](https://github.com/palexdev/MaterialFX/wiki/Dialogs)
-* [Notification](https://github.com/palexdev/MaterialFX/wiki/me/Notifications)
+* [Notification](https://github.com/palexdev/MaterialFX/wiki/Notifications)
 * [Loader](https://github.com/palexdev/MaterialFX/wiki/Loaders)
 * [Ripple Generator](https://github.com/palexdev/MaterialFX/wiki/RippleGenerator)
 &nbsp;
