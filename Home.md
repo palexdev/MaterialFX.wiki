@@ -1,2 +1,4 @@
-<p style="text-align: center;">Welcome to the MaterialFX wiki!</p>
+<div align="center">
 
+### Welcome to the MaterialFX wiki!
+</div>
