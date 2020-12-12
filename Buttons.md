@@ -12,10 +12,10 @@
 | rippleOutDuration | specifies the out anmation duration of ripples    |
 
 ### Styleable Properties
-| Property   | Description                                      | Type       | CSS Declaration  | Values (specified only for CSS)   |
-|------------|--------------------------------------------------|------------|------------------|-----------------------------------|
-| depthLevel | Specifies the shadow strength                    | Enumerator |                  |                                   |
-| buttonType | Specifies how the button appears, flat or raised | Enumerator | -mfx-button-type | FLAT, RAISED (not case-sensitive) |
+| Property   | Description                                      | Type       | CSS Declaration  | Values (specified only for CSS)       |
+|------------|--------------------------------------------------|------------|------------------|---------------------------------------|
+| depthLevel | Specifies the shadow strength around the button  | Enumerator | -mfx-depth-level | Level0 to Level5 (not case-sensitive) |
+| buttonType | Specifies how the button appears, flat or raised | Enumerator | -mfx-button-type | FLAT, RAISED (not case-sensitive)     |
 
 &nbsp;
 
