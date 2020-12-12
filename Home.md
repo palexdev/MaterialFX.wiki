@@ -15,12 +15,13 @@
 ### Components
 * [Button](https://github.com/palexdev/MaterialFX/wiki/Buttons)
 * [Check Box](https://github.com/palexdev/MaterialFX/wiki/Checkboxes)
-* [Toggles](https://github.com/palexdev/MaterialFX/wiki/Toggles)
-* [Scroll Pane](https://github.com/palexdev/MaterialFX/wiki/ScrollPanes)
+* [Combo Boxes](https://github.com/palexdev/MaterialFX/wiki/Comboboxes)
 * [Dialog](https://github.com/palexdev/MaterialFX/wiki/Dialogs)
-* [Notification](https://github.com/palexdev/MaterialFX/wiki/Notifications)
 * [Loader](https://github.com/palexdev/MaterialFX/wiki/Loaders)
+* [Notification](https://github.com/palexdev/MaterialFX/wiki/Notifications)
 * [Ripple Generator](https://github.com/palexdev/MaterialFX/wiki/RippleGenerator)
+* [Scroll Pane](https://github.com/palexdev/MaterialFX/wiki/ScrollPanes)
+* [Toggles](https://github.com/palexdev/MaterialFX/wiki/Toggles)
 &nbsp;
 
 ### Features Preview
