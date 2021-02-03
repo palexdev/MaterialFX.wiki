@@ -21,10 +21,11 @@
 * [List View](https://github.com/palexdev/MaterialFX/wiki/Listviews)
 * [Loader](https://github.com/palexdev/MaterialFX/wiki/Loaders)
 * [Notification](https://github.com/palexdev/MaterialFX/wiki/Notifications)
-* [Profress Spinner](https://github.com/palexdev/MaterialFX/wiki/ProgressSpinners)
+* [Progress Spinner](https://github.com/palexdev/MaterialFX/wiki/ProgressSpinners)
 * [Radio Button](https://github.com/palexdev/MaterialFX/wiki/Radiobuttons)
 * [Ripple Generator](https://github.com/palexdev/MaterialFX/wiki/RippleGenerator)
 * [Scroll Pane](https://github.com/palexdev/MaterialFX/wiki/ScrollPanes)
+* [Text Field](https://github.com/palexdev/MaterialFX/wiki/Textfields)
 * [Toggles](https://github.com/palexdev/MaterialFX/wiki/Toggles)
 &nbsp;
 
