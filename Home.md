@@ -27,6 +27,7 @@
 * [Scroll Pane](https://github.com/palexdev/MaterialFX/wiki/ScrollPanes)
 * [Text Field](https://github.com/palexdev/MaterialFX/wiki/Textfields)
 * [Toggles](https://github.com/palexdev/MaterialFX/wiki/Toggles)
+* [Tree View](https://github.com/palexdev/MaterialFX/wiki/TreeViews)
 &nbsp;
 
 ### Features Preview
