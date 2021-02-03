@@ -12,4 +12,5 @@
 | markSize       | Specifies the size of the mark                     | Double | -mfx-mark-size       | Any number                                       |
 
 &nbsp;
+
 You can also customize the RippleGenerator using CSS with the selector .ripple-generator, more info here [Ripple Generator](https://github.com/palexdev/MaterialFX/wiki/Home/RippleGenerator)
