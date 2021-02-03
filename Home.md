@@ -16,6 +16,7 @@
 * [Button](https://github.com/palexdev/MaterialFX/wiki/Buttons)
 * [Check Box](https://github.com/palexdev/MaterialFX/wiki/Checkboxes)
 * [Combo Boxes](https://github.com/palexdev/MaterialFX/wiki/Comboboxes)
+* [Date Picker](https://github.com/palexdev/MaterialFX/wiki/DatePickers)
 * [Dialog](https://github.com/palexdev/MaterialFX/wiki/Dialogs)
 * [List View](https://github.com/palexdev/MaterialFX/wiki/Listviews)
 * [Loader](https://github.com/palexdev/MaterialFX/wiki/Loaders)
