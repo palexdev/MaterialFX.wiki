@@ -10,6 +10,9 @@
 | maxRowsCombo | Specifies the max value in the combo box | Integer |                 | Any integer number                                       |
 
 &nbsp;
+
+Side note: this control uses MFXTableColumnCell, MFXTableRowCell and MFXTableRow for the columns and the rows.
+
 &nbsp;
 
 
