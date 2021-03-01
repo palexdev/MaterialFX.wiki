@@ -1,7 +1,7 @@
 ### MFXProgressSpinners
 
-* Styleclass: mfx-spinner
-* Stylesheet: mfx-spinner.css
+* Styleclass: mfx-progress-spinner
+* Stylesheet: mfx-progress-spinner.css
 
 ### Properties
 | Property      | Description                                   | Type   | CSS Declaration     | Values (specified only for CSS) |
