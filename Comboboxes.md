@@ -22,7 +22,7 @@
 ### MFXLegacyComboBoxes
 
 * Styleclass: mfx-legacy-combo-box
-* Stylesheet: mfx-legacy-combobox.css
+* Stylesheet: mfx-combobox.css (legacy subfolder)
 
 ### Styleable Properties
 | Property           | Description                                                             | Type    | CSS Declaration           | Values (specified only for CSS)          |
