@@ -27,6 +27,7 @@
 * [Radio Button](https://github.com/palexdev/MaterialFX/wiki/Radiobuttons)
 * [Ripple Generator](https://github.com/palexdev/MaterialFX/wiki/RippleGenerator)
 * [Scroll Pane](https://github.com/palexdev/MaterialFX/wiki/ScrollPanes)
+* [Table](https://github.com/palexdev/MaterialFX/wiki/Tables)
 * [Text Field](https://github.com/palexdev/MaterialFX/wiki/Textfields)
 * [Toggles](https://github.com/palexdev/MaterialFX/wiki/Toggles)
 * [Tree View](https://github.com/palexdev/MaterialFX/wiki/TreeViews)
